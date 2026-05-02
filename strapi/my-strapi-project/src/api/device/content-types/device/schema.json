@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "devices",
+  "info": {
+    "singularName": "device",
+    "pluralName": "devices",
+    "displayName": "Device"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "DeviceID": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    }
+  }
+}
